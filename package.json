@@ -1,0 +1,9 @@
+{
+  "name": "mental-health-chatbot",
+  "private": true,
+  "scripts": {
+    "setup": "python setup.py",
+    "dev": "python run.py",
+    "build": "echo 'Python Streamlit app - no build needed'"
+  }
+}
